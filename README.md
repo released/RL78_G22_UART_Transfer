@@ -40,9 +40,10 @@ No protocol parser, Flash operation or formatted log belongs in an ISR.
 
 ## Smart Configurator
 
-Open this project's same-name `.scfg` from the CS+ Smart Configurator node.
-After editing, use **Generate Code**, then **Rebuild** or the PowerShell command
-below. Xmodem uses UART peripherals; UART0 remains the independent text Log.
+- Open this project's same-name `.scfg` from the CS+ Smart Configurator node.
+- After editing, use **Generate Code**, then **Rebuild** in CS+.
+- The command-line build below is optional.
+- Framed UART updates use UART1. UART0 carries diagnostic text only.
 
 Pre-build checks the MCU, pins, clocks, serial contract and actual generated
 registers, then creates this project's `sc_peripheral_config.generated.h` for
